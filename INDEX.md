@@ -3,7 +3,7 @@ title: "School of Teacher Education (STE) Knowledge Base - Master Map of Content
 type: "index"
 tags: [wku, ste, map-of-content, index, master-index, knowledge-base, root]
 source_url: "https://www.wku.edu/ste/"
-last_updated: "2026-09-04"
+last_updated: "2026-12-19"
 summary: "Central Map of Content (MOC) and authoritative navigation index for the WKU School of Teacher Education Knowledge Base."
 ---
 
@@ -170,7 +170,7 @@ Explore the ten core knowledge domains of the School of Teacher Education:
 
 ### 10. News & Media (Living)
 *   [[news-and-media/INDEX|STE News and Media Map of Content]] — curated STE stories from WKU/CEBS News (2025–2026)
-*   Highlights: U.S. News 2027 Undergraduate Teaching No. 12 (South), Forsythe Scholars, Project THRIVE, CAEP accreditation, Tassell Distinguished Professor, CEC Noel appointment, Teachers of Promise, Distinguished Educator Awards
+*   Highlights: December 2026 STE faculty publications, Madison Davenport Elementary Education story, Kentucky Teacher Hall of Fame Class of 2026 induction, Center for Gifted Studies State of the States research partnership, U.S. News 2027 Undergraduate Teaching No. 12 (South), Forsythe Scholars, Project THRIVE, CAEP accreditation, Tassell Distinguished Professor, CEC Noel appointment, Teachers of Promise, Distinguished Educator Awards
 
 ---
 
