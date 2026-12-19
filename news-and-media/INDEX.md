@@ -3,22 +3,25 @@ title: "STE News and Media Map of Content"
 type: "index"
 tags: [wku, ste, news, media, cebs, map-of-content]
 source_url: "https://www.wku.edu/cebs/news/index.php"
-last_updated: "2026-11-12"
+last_updated: "2026-12-19"
 summary: "Living index of newsworthy stories about the WKU School of Teacher Education drawn from official WKU/CEBS news and social channels."
 ---
 
 # STE News and Media
 
-Curated news entries about the **School of Teacher Education (STE)** and closely related CEBS teacher-preparation stories. Primary scan sources: [WKU News](https://www.wku.edu/news/), [CEBS News](https://www.wku.edu/cebs/news/index.php) (archive: [categoryid=342](https://www.wku.edu/news/articles/?categoryid=342&multinewsid=234&view=archive)), [@WKUCEBS](https://x.com/WKUCEBS), [@wku](https://x.com/wku), and [WKUNews on YouTube](https://www.youtube.com/@WKUNews/videos).
+Curated news entries about the **School of Teacher Education (STE)** and closely related CEBS teacher-preparation stories. Primary scan sources: [WKU News](https://www.wku.edu/news/), [CEBS News](https://www.wku.edu/cebs/news/index.php) (archive: [categoryid=342](https://www.wku.edu/news/articles/?categoryid=342&multinewsid=234&view=archive)), [@WKUCEBS](https://x.com/WKUCEBS), [@wku](https://x.com/wku), [WKU College of Education and Behavioral Sciences on LinkedIn](https://www.linkedin.com/company/wkucebs), and [WKUNews on YouTube](https://www.youtube.com/@WKUNews/videos).
 
 ---
 
 ## 2026
 
+*   [[news-and-media/ste-faculty-publications-december-2026|STE faculty publications announced by CEBS (December 10, 2026)]]
+*   [[news-and-media/madison-davenport-elementary-education-2026|Madison Davenport — Elementary Education student story (December 4, 2026)]]
+*   [[news-and-media/kentucky-teacher-hall-of-fame-class-2026|Kentucky Teacher Hall of Fame — Class of 2026 inducted December 4]]
+*   [[news-and-media/center-for-gifted-studies-state-of-the-states-2026|Center for Gifted Studies — State of the States research partner (November 30, 2026)]]
 *   [[news-and-media/super-saturdays-fall-2026|Center for Gifted Studies — 2026 Fall Super Saturdays]]
 *   [[news-and-media/madison-womack-special-education-teacher-of-the-year-2026|Madison Womack — Special Education Teacher of the Year (social proof)]]
 *   [[news-and-media/literacy-ambassadors-kra-conference-2026|Literacy Ambassadors at the Kentucky Reading Association conference (social proof; October 22, 2026)]]
-*   [[news-and-media/kentucky-teacher-hall-of-fame-class-2026|Kentucky Teacher Hall of Fame — Class of 2026]]
 *   [[news-and-media/caep-frank-murray-leadership-recognition-2026|CAEP Frank Murray Leadership Recognition (EPP team)]]
 *   [[news-and-media/project-inspire-grant-2026|Project INSPIRE — $1,249,373 OSEP grant (IECE–MSD)]]
 *   [[news-and-media/us-news-undergraduate-teaching-2027|U.S. News 2027 — Undergraduate Teaching Programs No. 12 (South)]]
